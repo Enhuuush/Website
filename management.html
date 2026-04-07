@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="mn">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>МРТ Менежмент ХХК</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="icon" type="image/png" href="logonew2.png">
+    <style>
+        :root {
+            --bg-dark: #0b1426;
+            --bg-dark-2: #0f1a30;
+            --bg-navbar-light: #e3f2fd;
+            --accent-cyan: #00d4ff;
+            --accent-teal: #00b8d4;
+            --text-white: #f0f4ff;
+            --text-light: #a0b4d0;
+            --text-dark: #1a2a44;
+            --gradient-main: linear-gradient(135deg, #00b8d4, #00d4ff);
+            --radius-lg: 20px;
+            --transition: 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--bg-dark);
+            color: var(--text-white);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Navigation */
+        .nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            padding: 15px 0;
+            background: var(--bg-navbar-light);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(0, 184, 212, 0.1);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+
+        .nav-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .back-link {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--text-dark);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+            transition: var(--transition);
+        }
+
+        .back-link:hover {
+            color: var(--accent-cyan);
+            transform: translateX(-5px);
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 160px 0 80px;
+            position: relative;
+            min-height: 80vh;
+            display: flex;
+            align-items: center;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .hero-content {
+            text-align: left;
+        }
+
+        .hero-content h1 {
+            font-size: clamp(28px, 4vw, 42px);
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 24px;
+            letter-spacing: -1px;
+        }
+
+        .hero-content h1 span {
+            display: inline-block;
+            margin-left: 8px;
+            background: var(--gradient-main);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-content p {
+            font-size: 16px;
+            color: var(--text-light);
+            margin-bottom: 24px;
+            max-width: 600px;
+            text-align: justify;
+        }
+
+        .hero-image {
+            position: relative;
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.5);
+        }
+
+        .hero-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.6s ease;
+        }
+
+        .hero-image:hover img {
+            transform: scale(1.03);
+        }
+
+        /* Services Grid */
+        .section {
+            padding: 100px 0;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-header h2 {
+            font-size: 36px;
+            font-weight: 800;
+            margin-bottom: 16px;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background: var(--bg-dark-2);
+            padding: 40px;
+            border-radius: var(--radius-lg);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: var(--gradient-main);
+            transform: scaleX(0);
+            transition: var(--transition);
+            transform-origin: left;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            background: rgba(15, 26, 48, 0.9);
+            border-color: var(--accent-cyan);
+            box-shadow: 0 20px 40px rgba(0, 212, 255, 0.1);
+        }
+
+        .service-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .service-card i {
+            font-size: 32px;
+            color: var(--accent-cyan);
+            margin-bottom: 24px;
+        }
+
+        .service-card h3 {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 16px;
+        }
+
+        .service-card p {
+            color: var(--text-light);
+            font-size: 15px;
+            text-align: justify;
+        }
+
+        /* Footer */
+        .footer {
+            padding: 60px 0;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 14px;
+        }
+
+        @media (max-width: 768px) {
+            .hero-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+                text-align: center;
+            }
+
+            .hero-content p {
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .hero {
+                padding-top: 120px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="nav">
+        <div class="container">
+            <div class="nav-content">
+                <a href="index.html" class="back-link">
+                    <i class="fas fa-arrow-left"></i> Буцах
+                </a>
+                <img src="Management.png" alt="MRT Management" style="height: 85px; width: auto;">
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <h1>МРТ Менежмент <span>ХХК</span></h1>
+                    <p>«МРТ Менежмент» ХХК нь нийт группын хэмжээний болон зөвлөх чиг үүргийг гүйцэтгэдэг үйлчилгээний
+                        компани юм. Бид олон улсын стандартад нийцсэн мэргэжлийн удирдлагын багтайгаар үйл ажиллагаагаа
+                        явуулж байна.</p>
+
+                    <p>Бид Монгол, Хятад, Орос улсуудын нутаг дэвсгэрт бизнесийн шинэ чиглэлүүдийг хөгжүүлэхэд оролцож,
+                        бие даасан ба хамтарсан бизнесийн төслүүдийн талаар олон улсын хөрөнгө оруулагч нартай идэвхтэй
+                        хамтран ажиллаж байна.</p>
+
+                    <p>Манай компани хоёр талт гадаад худалдаа болон бүс нутгийн эдийн засгийн коридорын хөтөлбөрийн
+                        хүрээнд зуучлагч эсвэл бие даасан түнш болж хамтран ажиллах, хөрөнгө оруулагч нарт бодит
+                        туслалцаа үзүүлэхэд бэлэн байна.</p>
+                </div>
+                <div class="hero-image">
+                    <img src="Data_Management.jpg" alt="Presentation Image">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Үндсэн чиглэлүүд</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-chess"></i>
+                    <h3>Стратеги төлөвлөлт</h3>
+                    <p>Группийн урт хугацааны хөгжлийн бодлого боловсруулах, зах зээлийн судалгаа хийх.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>Зөвлөх үйлчилгээ</h3>
+                    <p>Монгол улсын хууль тогтоомжид нийцүүлэн хуулийн этгээд үүсгэн байгуулах, бүртгүүлэх, цаашид
+                        хууль зүйн зөвлөгөө өгөх,бизнес эрхлэлтийн тохиромжтой зохион байгуулалт, эрх зүйн хэлбэрийг
+                        сонгох, тодорхой чиглэлд санхүү, эдийн засгийн нөхцөл байдлын шинжилгээ хийх.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-users-gear"></i>
+                    <h3>Хүний нөөцийн цогц үйлчилгээ</h3>
+                    <p>Монгол улсын нутаг дэвсгэрт шаардагдаж буй, ур чадвартай ажилтныг сонгох, хүний нөөц болон
+                        санхүүгийн тайлантай холбоотой бичиг баримт бүрдүүлэх.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-users-gear"></i>
+                    <h3>Бусад үйлчилгээ</h3>
+                    <p>Монгол улсын нутаг дэвсгэрт бизнес нээх, эрхлэхтэй холбоотой оновчтой шийдлүүдийг хайхад туслах
+                        Хамгийн тохиромжтой офисын байр хайх, мэдээлэл-технологийн үйлчилгээ үзүүлэх, бизнес эрхлэх тав
+                        тухыг хангахад шаардлагатай офисын бүх хэрэгслийг бүрдүүлэх,
+                        Монгол улсын бүх түвшний төрийн байгууллагуудтай харилцах, бизнес эрхлэх явцад үүссэн төрөл
+                        бүрийн асуудлуудыг шийдвэрлэхэд зөвлөх үйлчилгээ үзүүлэх.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 МРТ Менежмент ХХК. Бүх эрх хуулиар хамгаалагдсан.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

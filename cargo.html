@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="mn">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>МРТ Карго ХХК</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="icon" type="image/png" href="logonew2.png">
+    <style>
+        :root {
+            --bg-dark: #0b1426;
+            --bg-dark-2: #0f1a30;
+            --bg-navbar-light: #e3f2fd;
+            --accent-cyan: #00d4ff;
+            --accent-teal: #00b8d4;
+            --text-white: #f0f4ff;
+            --text-light: #a0b4d0;
+            --text-dark: #1a2a44;
+            --gradient-main: linear-gradient(135deg, #00b8d4, #00d4ff);
+            --radius-lg: 20px;
+            --transition: 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--bg-dark);
+            color: var(--text-white);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Navigation */
+        .nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            padding: 15px 0;
+            background: var(--bg-navbar-light);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(0, 184, 212, 0.1);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+
+        .nav-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .back-link {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--text-dark);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+            transition: var(--transition);
+        }
+
+        .back-link:hover {
+            color: var(--accent-cyan);
+            transform: translateX(-5px);
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 160px 0 80px;
+            position: relative;
+            min-height: 80vh;
+            display: flex;
+            align-items: center;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .hero-content {
+            text-align: left;
+        }
+
+        .hero-content h1 {
+            font-size: clamp(28px, 4vw, 42px);
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 24px;
+            letter-spacing: -1px;
+        }
+
+        .hero-content h1 span {
+            display: inline-block;
+            margin-left: 8px;
+            background: var(--gradient-main);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-content p {
+            font-size: 16px;
+            color: var(--text-light);
+            margin-bottom: 24px;
+            max-width: 600px;
+            text-align: justify;
+        }
+
+        .hero-image {
+            position: relative;
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.5);
+            max-height: 450px;
+            display: flex;
+            align-items: center;
+        }
+
+        .hero-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.6s ease;
+        }
+
+        .hero-image:hover img {
+            transform: scale(1.05);
+        }
+
+        /* Services Grid */
+        .section {
+            padding: 100px 0;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-header h2 {
+            font-size: 36px;
+            font-weight: 800;
+            margin-bottom: 16px;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background: var(--bg-dark-2);
+            padding: 40px;
+            border-radius: var(--radius-lg);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: var(--gradient-main);
+            transform: scaleX(0);
+            transition: var(--transition);
+            transform-origin: left;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            background: rgba(15, 26, 48, 0.9);
+            border-color: var(--accent-cyan);
+            box-shadow: 0 20px 40px rgba(0, 212, 255, 0.1);
+        }
+
+        .service-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .service-card i {
+            font-size: 32px;
+            color: var(--accent-cyan);
+            margin-bottom: 24px;
+        }
+
+        .service-card h3 {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 16px;
+        }
+
+        .service-card p {
+            color: var(--text-light);
+            font-size: 15px;
+            text-align: justify;
+        }
+
+        /* Footer */
+        .footer {
+            padding: 60px 0;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 14px;
+        }
+
+        @media (max-width: 768px) {
+            .hero-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+                text-align: center;
+            }
+
+            .hero-content p {
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .hero {
+                padding-top: 120px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="nav">
+        <div class="container">
+            <div class="nav-content">
+                <a href="index.html" class="back-link">
+                    <i class="fas fa-arrow-left"></i> Буцах
+                </a>
+                <img src="logonew2.png" alt="MRT Cargo" style="height: 65px; width: auto;">
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <h1>МРТ Карго <span>ХХК</span></h1>
+                    <p>МРТ Карго ХХК нь БНХАУ-аас ОХУ, Европ тив, Европ, ОХУ-аас БНХАУ-д тээвэрлэгдэх дамжин өнгөрөх
+                        чингэлгийн галт тэрэгний тээврийг амжилттай зохион байгуулж байгаа бөгөөд Монгол улсын нутгаар
+                        дамжин тээвэрлэгдэж байгаа чингэлгийн галт тэрэгний зонхилох хувийг “МРТ Карго” ХХК дангаар
+                        тэврийг хариуцан зохион байгуулж байна.</p>
+                    <p>ОХУ, Европ, Ази, Америк-с импортын чингэлгийн тээвэр, Европ-с болон Нидерланд, Латви зэрэг
+                        улсаас авто тээвэрээр ачаа тээвэрлэх ажлыг хариуцан зохион байгуулахаас гадна Солонгос, Зүүн
+                        Азийн орнуудаас ОХУ-ын Владивосток боомтоор дамжуулан ачаа тээвэр зучийн ажлыг гүйцэтгэж байна.
+                        Мөн Монгол улсаас ОХУ-р дамжуулан мах махан бүтээгдэхүүн, ноос ноолуурын экспортын тээврийг хийж
+                        байна.</p>
+                </div>
+                <div class="hero-image">
+                    <img src="Cargo.jpeg" alt="Cargo Logistics and Warehouse">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Үндсэн чиглэлүүд</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-truck-loading"></i>
+                    <h3>Олон улсын чингэлэг тээвэр</h3>
+                    <p>Олон улсын чингэлэг тээврийн цогц үйлчилгээ.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-file-invoice-dollar"></i>
+                    <h3>Гаалийн зуучлал</h3>
+                    <p>Экспорт, импортын ачааны гаалийн бүрдүүлэлтийг түргэн шуурхай, мэргэжлийн түвшинд гүйцэтгэх.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-route"></i>
+                    <h3>Логистикийн оновчлол</h3>
+                    <p>Тээвэрлэлтийн маршрутыг оновчлох, нийлүүлэлтийн сүлжээний зардлыг бууруулах зөвлөгөө.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 МРТ Карго ХХК. Бүх эрх хуулиар хамгаалагдсан.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

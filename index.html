@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="mn">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Монретранс Групп</title>
+    <meta name="description"
+        content="MRT Group - Олон улсын тээвэр логистик, худалдаа, технологийн чиглэлээр үйл ажиллагаа явуулдаг группийн компани.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="logonew2.png">
+</head>
+
+<body>
+    <!-- Cursor Glow Effect -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <img src="logonew2.png" alt="MRT Group" class="logo-img"
+                    style="height: 80px; width: auto; max-width: 100%; object-fit: contain;">
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Нүүр</a></li>
+                <li><a href="#about" class="nav-link">Бидний тухай</a></li>
+                <li><a href="#companies" class="nav-link">Компаниуд</a></li>
+                <li><a href="#stats" class="nav-link">Статистик</a></li>
+                <li><a href="#services" class="nav-link">Үйлчилгээ</a></li>
+                <li><a href="#team" class="nav-link">Баг</a></li>
+                <li><a href="#partners" class="nav-link">Түншүүд</a></li>
+                <li><a href="#contact" class="nav-link">Холбоо барих</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <div class="hero-particles" id="particles"></div>
+            <div class="hero-gradient"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-left">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    Монголын тэргүүлэгч групп компани
+                </div>
+                <h1 class="hero-title">
+                    <span class="title-line">Логистикийг</span>
+                    <span class="title-line title-gradient">хялбараар шийднэ</span>
+                </h1>
+                <p class="hero-description">
+                    Олон улсын тээвэр логистик, худалдаа, зөвлөх үйлчилгээ, салбартаа 20+ жил амжилттай үйл ажиллагаа
+                    явуулж буй
+                    групп компани. Бид инноваци, мэргэжлийн ур чадвар, найдвартай байдлаар зах зээлийг тэргүүлнэ.
+                </p>
+                <div class="hero-actions">
+                    <a href="#companies" class="btn btn-primary">
+                        <span>Дэлгэрэнгүй</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-outline">
+                        <span>Холбоо барих</span>
+                    </a>
+                </div>
+                <div class="hero-stats-mini">
+                    <div class="hero-stat-item">
+                        <span class="hero-stat-number" data-target="20">0</span><span class="hero-stat-suffix">+</span>
+                        <span class="hero-stat-label">Жилийн туршлага</span>
+                    </div>
+                    <div class="hero-stat-divider"></div>
+                    <div class="hero-stat-item">
+                        <span class="hero-stat-number" data-target="5:">0</span><span class="hero-stat-suffix">+</span>
+                        <span class="hero-stat-label">Компани</span>
+                    </div>
+                    <div class="hero-stat-divider"></div>
+                    <div class="hero-stat-item">
+                        <span class="hero-stat-number" data-target="100">0</span><span class="hero-stat-suffix">+</span>
+                        <span class="hero-stat-label">Ажилтан</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-right">
+                <video class="hero-video" autoplay loop muted playsinline poster="hero_cargo.png" id="heroVideo">
+                    <source src="hero_video.mp4" type="video/mp4">
+                    <img src="hero_cargo.png" alt="MRT Group - Cargo Logistics" class="hero-image">
+                </video>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-line"></div>
+            <span>Доош гүйлгэнэ үү</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Бидний тухай</span>
+                <h2 class="section-title">Алсын хараа, <span class="text-gradient">үнэ цэнэ</span></h2>
+                <p class="section-subtitle">Бид зөвхөн бизнес эрхэлдэггүй — бид ирээдүйг бүтээдэг</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="about-card-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>Алсын хараа</h3>
+                    <p>Монголын эдийн засгийн хөгжилд тэргүүлэгч үүрэг гүйцэтгэж, олон улсын жишигт нийцсэн үйлчилгээ
+                        үзүүлэх.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-card-icon">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3>Эрхэм зорилго</h3>
+                    <p>Хэрэглэгчдийн хэрэгцээнд нийцсэн шинэлэг, чанартай бүтээгдэхүүн үйлчилгээ бий болгон нийлүүлэх.
+                    </p>
+                </div>
+                <div class="about-card">
+                    <div class="about-card-icon">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <h3>Үнэт зүйлс</h3>
+                    <p>Шударга байдал, инноваци, хариуцлага, хамтын ажиллагаа — бидний үндсэн үнэт зүйлс.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-card-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>Инноваци</h3>
+                    <p>Технологийн хамгийн сүүлийн үеийн шийдлүүдийг нэвтрүүлэн, салбартаа шинэ стандартуудыг тогтоож
+                        байна.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Companies Section -->
+    <section class="section companies" id="companies">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag section-tag-dark">Манай компаниуд</span>
+                <h2 class="section-title" style="color: var(--text-dark)">Группийн <span
+                        class="text-gradient-dark">компаниуд</span></h2>
+            </div>
+            <div class="companies-grid">
+                <div class="company-card" data-tilt>
+                    <div class="company-card-bg"></div>
+                    <div class="company-icon"><i class="fas fa-sitemap"></i></div>
+                    <h3>МРТ Менежмент ХХК</h3>
+                    <p>Группийн хэмжээний болон зөвлөх чиг үүргийг гүйцэтгэдэг үйлчилгээний компани юм.</p>
+                    <div class="company-tags">
+                        <span class="tag">Менежмент</span>
+                        <span class="tag">Стратеги</span>
+                    </div>
+                    <a href="management.html" target="_blank" class="btn-more">Дэлгэрэнгүй <i
+                            class="fas fa-external-link-alt"></i></a>
+                </div>
+                <div class="company-card" data-tilt>
+                    <div class="company-card-bg"></div>
+                    <div class="company-icon"><i class="fas fa-train"></i></div>
+                    <h3>Монретранс ХХК</h3>
+                    <p>Монгол Улсын нутаг дэвсгэрт үйл ажиллагаа явуулдаг Олон Улсын тээвэр зуучийн томоохон
+                        компаниудын нэг юм.
+                    </p>
+                    <div class="company-tags">
+                        <span class="tag">Төмөр зам</span>
+                        <span class="tag">Транзит</span>
+                    </div>
+                    <a href="monretrans.html" target="_blank" class="btn-more">Дэлгэрэнгүй <i
+                            class="fas fa-external-link-alt"></i></a>
+                </div>
+                <div class="company-card" data-tilt>
+                    <div class="company-card-bg"></div>
+                    <div class="company-icon"><i class="fas fa-train"></i></div>
+                    <h3>МРТ Карго ХХК</h3>
+                    <p>Олон улсын ачаа тээвэр, логистикийн цогц үйлчилгээ, гаалийн зуучлал.</p>
+                    <div class="company-tags">
+                        <span class="tag">Карго</span>
+                        <span class="tag">Логистик</span>
+                    </div>
+                    <a href="cargo.html" target="_blank" class="btn-more">Дэлгэрэнгүй <i
+                            class="fas fa-external-link-alt"></i></a>
+                </div>
+                <div class="company-card" data-tilt>
+                    <div class="company-card-bg"></div>
+                    <div class="company-icon"><i class="fas fa-chart-pie"></i></div>
+                    <h3>МРТ Финанс ХХК</h3>
+                    <p>Санхүүгийн зөвлөх үйлчилгээ, хөрөнгө оруулалт, даатгал, санхүүгийн шийдлүүд.</p>
+                    <div class="company-tags">
+                        <span class="tag">Санхүү</span>
+                        <span class="tag">Хөрөнгө оруулалт</span>
+                    </div>
+                    <a href="finance.html" target="_blank" class="btn-more">Дэлгэрэнгүй <i
+                            class="fas fa-external-link-alt"></i></a>
+                </div>
+                <div class="company-card" data-tilt>
+                    <div class="company-card-bg"></div>
+                    <div class="company-icon"><i class="fas fa-globe-europe"></i></div>
+                    <h3>Русэкспорт ХХК</h3>
+                    <p>“Русэкспорт” компани нь бараа бүтээгдэхүүний экспорт импортын цогц үйлчилгээг үзүүлдэг.
+                    <div class="company-tags">
+                        <span class="tag">Экспорт</span>
+                        <span class="tag">Олон улсын худалдаа</span>
+                    </div>
+                    <a href="rusexport.html" target="_blank" class="btn-more">Дэлгэрэнгүй <i
+                            class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="section stats" id="stats">
+        <div class="stats-bg"></div>
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-calendar-alt"></i></div>
+                    <div class="stat-number" data-target="20">0</div>
+                    <div class="stat-suffix">+</div>
+                    <div class="stat-label">Жилийн туршлага</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-building"></i></div>
+                    <div class="stat-number" data-target="5">0</div>
+                    <div class="stat-suffix">+</div>
+                    <div class="stat-label">Компани</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-users"></i></div>
+                    <div class="stat-number" data-target="100">0</div>
+                    <div class="stat-suffix">+</div>
+                    <div class="stat-label">Ажилтан</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-handshake"></i></div>
+                    <div class="stat-number" data-target="2000">0</div>
+                    <div class="stat-suffix">+</div>
+                    <div class="stat-label">Үйлчлүүлэгч</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-globe-asia"></i></div>
+                    <div class="stat-number" data-target="12">0</div>
+                    <div class="stat-suffix"></div>
+                    <div class="stat-label">Улс оронд</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-trophy"></i></div>
+                    <div class="stat-number" data-target="35">0</div>
+                    <div class="stat-suffix">+</div>
+                    <div class="stat-label">Шагнал</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag section-tag-dark">Үйлчилгээ</span>
+                <h2 class="section-title" style="color: var(--text-dark)">Бидний <span
+                        class="text-gradient-dark">үйлчилгээ</span></h2>
+                <p class="section-subtitle section-subtitle-dark">Бизнесийн бүхий л чиглэлд цогц шийдэл</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-number">01</div>
+                    <div class="service-icon"><i class="fas fa-train"></i></div>
+                    <h3 class="text-gradient-dark">Тээвэр зуучлал</h3>
+                    <ul class="service-list">
+                        <li><i class="fas fa-calculator"></i> Ачаа тээвэрлэлтийн тээврийн хөлс ба тээвэрлэлтийн хугацааг
+                            тооцоолох</li>
+                        <li><i class="fas fa-truck-ramp-box"></i> Автомашин болон вагоноор ачааг орон нутаг, транзит,
+                            экспорт, импорт чиглэлээр тээвэрлэхэд зуучлах</li>
+                        <li><i class="fas fa-comments-dollar"></i> Ачаа тээвэрлэлт хийх талаар мэргэжлийн зөвлөгөө өгөх
+                        </li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-number">02</div>
+                    <div class="service-icon"><i class="fas fa-shield-halved"></i></div>
+                    <h3 class="text-gradient-dark">Ачааны даатгал</h3>
+                    <p>Тээвэрлэлтийн явцад үүсэх аливаа эрсдэлээс урьдчилан сэргийлэх зорилгоор харилцагч ачаа тээврийн
+                        даатгалын үйлчилгээг авах боломжтой. Захиалагчийн хүсэлт, сонирхолын дагуу:</p>
+                    <ul class="service-list">
+                        <li><i class="fas fa-fire"></i> Галын аюул</li>
+                        <li><i class="fas fa-cloud-showers-heavy"></i> Байгалийн гамшиг</li>
+                        <li><i class="fas fa-car-crash"></i> Зам тээврийн осол</li>
+                        <li><i class="fas fa-user-secret"></i> Хулгай</li>
+                        <li><i class="fas fa-users-slash"></i> Гуравдагч этгээдийн санамсаргүй болон санаатай үйлдэл
+                        </li>
+                        <li><i class="fas fa-briefcase"></i> Ажил мэргэжлийн</li>
+                        <li><i class="fas fa-truck-moving"></i> Зам тээврийн хөдөлгөөний үеийн</li>
+                    </ul>
+                    <p>гэх зэрэг төрөлжсөн даатгалд хамрагдах бүрэн боломжтой.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-number">03</div>
+                    <div class="service-icon"><i class="fas fa-chart-line"></i></div>
+                    <h3 class="text-gradient-dark">Бизнес зөвлөгөө</h3>
+                    <ul class="service-list">
+                        <li><i class="fas fa-chess"></i> Стратеги төлөвлөлт, зах зээлийн судалгаа</li>
+                        <li><i class="fas fa-gavel"></i> Хууль эрх зүй, санхүүгийн зөвлөгөө</li>
+                        <li><i class="fas fa-users-gear"></i> Хүний нөөцийн цогц менежмент</li>
+                        <li><i class="fas fa-lightbulb"></i> Бизнес эрхлэлтийн оновчтой шийдлүүд</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-number">04</div>
+                    <div class="service-icon"><i class="fas fa-file-contract"></i></div>
+                    <h3 class="text-gradient-dark">Төлөөлөх үйлчилгээ</h3>
+                    <ul class="service-list">
+                        <li><i class="fas fa-file-signature"></i> МТЗ-ын өртөөд болон БНХАУ-ын Эрээн хотод буулгалтаас
+                            суларсан хоосон буцах ОХУ-ын хувийн эзэмшлийн вагонд тээврийн бичиг баримт бүрдүүлж явуулах
+                        </li>
+                        <li><i class="fas fa-train-subway"></i> ОХУ-ын хувийн эзэмшлийн вагонд ачилт хийхэд зуучлах</li>
+                        <li><i class="fas fa-map-location-dot"></i> Улаанбаатар төмөр замаар болон ОХУ-аар тээвэрлэгдэх
+                            вагоны байршил тодорхойлох ба хөдөлгөөний түүхийг үзүүлэх</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-number">05</div>
+                    <div class="service-icon"><i class="fas fa-truck-fast"></i></div>
+                    <h3 class="text-gradient-dark">Тээврийн үйлчилгээ</h3>
+                    <p>Монретранс ХХК нь дэлхийн хаанаас ч бүх төрлийн ачааны тээвэрлэлтийг найдвартай түргэн шуурхай
+                        хийж гүйцэтгэж байна. Үүнд:</p>
+                    <ul class="service-list">
+                        <li><i class="fas fa-ship"></i> Экспорт импорт</li>
+                        <li><i class="fas fa-train"></i> Төмөр замын тээвэр</li>
+                        <li><i class="fas fa-truck"></i> Авто тээвэр</li>
+                        <li><i class="fas fa-weight-hanging"></i> Хэтрүү овортой ачааны тээвэр</li>
+                        <li><i class="fas fa-boxes-packing"></i> Холимог ачааны тээвэр</li>
+                        <li><i class="fas fa-biohazard"></i> Аюултай ачааны тээвэр</li>
+                        <li><i class="fas fa-star"></i> Тусгай ачааны тээвэр</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-number">06</div>
+                    <div class="service-icon"><i class="fas fa-globe-europe"></i></div>
+                    <h3 class="text-gradient-dark">Экспорт, импортын зуучлал</h3>
+                    <ul class="service-list">
+                        <li><i class="fas fa-file-invoice-dollar"></i> Барааны мэдүүлэг</li>
+                        <li><i class="fas fa-file-shield"></i> Зөвшөөрөл, бичиг баримтын бүрдүүлэлт</li>
+                        <li><i class="fas fa-truck-loading"></i> Ачаа ачих үйл ажиллагаа</li>
+                        <li><i class="fas fa-route"></i> Ложистик шийдлийн зардлын тооцоо</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="section team" id="team">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Манай баг</span>
+                <h2 class="section-title">Удирдлагын <span class="text-gradient">баг</span></h2>
+                <p class="section-subtitle">Туршлагатай, мэргэшсэн удирдлагууд</p>
+            </div>
+            <div class="team-grid">
+                <div class="team-card">
+                    <div class="team-avatar">
+                        <img src="AntonA.png" alt="Антон Черных"
+                            style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover;">
+                    </div>
+                    <h3>Антон Черных</h3>
+                    <span class="team-role">Группийн Ерөнхийлөгч</span>
+                    <p>Утас: +976 99116334</p>
+                    <div class="team-social">
+                        <a href="mailto:chernykh@mrt.mn"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <div class="team-avatar">
+                        <img src="Tcibikov.png" alt="Никита Цыбиков"
+                            style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover;">
+                    </div>
+                    <h3>Никита Цыбиков</h3>
+                    <span class="team-role">"МРТ Менежмент" ХХК-ийн Ерөнхий захирал</span>
+                    <p>Утас: +976 97116334</p>
+                    <div class="team-social">
+                        <a href="mailto:tsybikov@mrt.mn"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <div class="team-avatar">
+                        <img src="Pavel.png" alt="Павел Юдалевич"
+                            style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover;">
+                    </div>
+                    <h3>Павел Юдалевич</h3>
+                    <span class="team-role">ООО "Монретранс" ХХК-ийн Ерөнхий захирал</span>
+                    <p>Утас: +7 (924) 711 - 11 - 47</p>
+                    <div class="team-social">
+                        <a href="mailto:iudalevich@mrt.mn"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <div class="team-avatar">
+                        <img src="Viktor.png" alt="Виктор Черных"
+                            style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover;">
+                    </div>
+                    <h3>Виктор Черных</h3>
+                    <span class="team-role">ООО "Монретранс" ХХК-ийн Үүсгэн байгуулагч</span>
+                    <p>Утас: +7 (914) 899 - 83 - 89</p>
+                    <div class="team-social">
+                        <a href="mailto:chernykh_VA@mrt.mn"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <div class="team-avatar">
+                        <img src="Yanchikov.png" alt="Антон Янчиков"
+                            style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover;">
+                    </div>
+                    <h3>Антон Янчиков</h3>
+                    <span class="team-role">ООО "Монретранс" ХХК-ийн Үүсгэн байгуулагч</span>
+                    <p>Утас: +7 (964) 358 - 66 - 33</p>
+                    <div class="team-social">
+                        <a href="mailto:yanchikov@mrt.mn"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <div class="team-avatar">
+                        <img src="Zul.png" alt="Зул Цэрэндамба"
+                            style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover;">
+                    </div>
+                    <h3>Ц. Зул</h3>
+                    <span class="team-role">"МРТ Карго" ХХК-ийн Ерөнхий захирал</span>
+                    <p>Утас: +976 94116334</p>
+                    <div class="team-social">
+                        <a href="mailto:zul@mrt.mn"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <div class="team-avatar">
+                        <img src="Batkhuyag.png" alt="ПБатхуяг"
+                            style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover;">
+                    </div>
+                    <h3>П. Батхуяг</h3>
+                    <span class="team-role">"Монретранс" ХХК-ийн Ерөнхий захирал</span>
+                    <p>Утас: +976 99111217</p>
+                    <div class="team-social">
+                        <a href="mailto:batkhuyag@mrt.mn"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <div class="team-avatar">
+                        <img src="Kapustin.png" alt="Никита Капустин"
+                            style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover;">
+                    </div>
+                    <h3>Никита Капустин</h3>
+                    <span class="team-role">ООО "Монретранс" ХХК-ийн Москва хот дахь салбарын захирал</span>
+                    <p>Утас: +7 (926) 039 - 4969</p>
+                    <div class="team-social">
+                        <a href="mailto:kapustin@mrt.mn"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+    </section>
+    <!-- Timeline Section -->
+    <section class="section timeline" id="timeline">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag section-tag-dark">Түүх</span>
+                <h2 class="section-title" style="color: var(--text-dark)">Бидний <span
+                        class="text-gradient-dark">замнал</span></h2>
+            </div>
+            <div class="timeline-container">
+                <!-- Image Reference -->
+                <div class="timeline-image-full" style="margin-top: 40px; text-align: center;">
+                    <img src="Zamnal.jpg" alt="Historical Path"
+                        style="max-width: 100%; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners Section -->
+    <section class="section partners" id="partners"
+        style="background: var(--bg-light); color: var(--text-dark); position: relative;">
+        <!-- Transition from previous section (Timeline is also light, so we just need padding or a subtle divider) -->
+        <div
+            style="position: absolute; top: -60px; left: 0; right: 0; height: 120px; background: var(--bg-light); clip-path: polygon(0 50%, 100% 0, 100% 100%, 0 100%);">
+        </div>
+
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag section-tag-dark">Түншүүд</span>
+                <h2 class="section-title">Харилцагч <span class="text-gradient-dark">түншүүд</span></h2>
+            </div>
+
+            <div class="team-grid partners-grid">
+                <!-- Belintertrans -->
+                <div class="team-card partner-card">
+                    <div class="partner-logo-container">
+                        <img src="Belinter.svg" alt="Belintertrans" class="partner-logo">
+                    </div>
+                    <h3>Белинтертранс</h3>
+                    <a href="https://belint.by/" target="_blank" class="btn-more">Вэбсайт <i
+                            class="fas fa-external-link-alt"></i></a>
+                </div>
+
+                <!-- Maksima Logistics -->
+                <div class="team-card partner-card">
+                    <div class="partner-logo-container">
+                        <img src="maksima.svg" alt="Максима Логистик" class="partner-logo">
+                    </div>
+                    <h3>Максима Логистик</h3>
+                    <a href="https://www.maxima-logistic.ru/" target="_blank" class="btn-more">Вэбсайт <i
+                            class="fas fa-external-link-alt"></i></a>
+                </div>
+
+                <!-- NPK -->
+                <div class="team-card partner-card">
+                    <div class="partner-logo-container">
+                        <img src="npk.svg" alt="НПК" class="partner-logo">
+                    </div>
+                    <h3>Новая Перевозочная</h3>
+                    <a href="https://npktrans.ru/" target="_blank" class="btn-more">Вэбсайт <i
+                            class="fas fa-external-link-alt"></i></a>
+                </div>
+
+                <!-- Ural-Trans -->
+                <div class="team-card partner-card">
+                    <div class="partner-logo-container">
+                        <img src="ural.svg" alt="Урал-Транс" class="partner-logo">
+                    </div>
+                    <h3>Уральская Транспортная Компания</h3>
+                    <a href="https://uraltranscom.ru/" target="_blank" class="btn-more">Вэбсайт <i
+                            class="fas fa-external-link-alt"></i></a>
+                </div>
+
+                <!-- Digital Logistics -->
+                <div class="team-card partner-card">
+                    <div class="partner-logo-container">
+                        <img src="Cifrovaya.png" alt="Цифровая логистика" class="partner-logo">
+                    </div>
+                    <h3>Цифровая логистика</h3>
+                    <a href="https://digitalrzd.ru/" target="_blank" class="btn-more">Вэбсайт <i
+                            class="fas fa-external-link-alt"></i></a>
+                </div>
+
+                <!-- NefteTransService -->
+                <div class="team-card partner-card">
+                    <div class="partner-logo-container">
+                        <img src="nefttrans.jpg" alt="Нефтетранссервис" class="partner-logo">
+                    </div>
+                    <h3>НефтеТрансСервис</h3>
+                    <a href="https://ntstrans.ru/" target="_blank" class="btn-more">Вэбсайт <i
+                            class="fas fa-external-link-alt"></i></a>
+                </div>
+
+                <!-- PGK -->
+                <div class="team-card partner-card">
+                    <div class="partner-logo-container">
+                        <img src="pgk.png" alt="ПГК" class="partner-logo">
+                    </div>
+                    <h3>ПГК</h3>
+                    <a href="https://pgk.ru/" target="_blank" class="btn-more">Вэбсайт <i
+                            class="fas fa-external-link-alt"></i></a>
+                </div>
+
+                <!-- RZD Logistics -->
+                <div class="team-card partner-card">
+                    <div class="partner-logo-container">
+                        <img src="R.png" alt="РЖД Логистика" class="partner-logo">
+                    </div>
+                    <h3>РЖД Логистика</h3>
+                    <a href="https://rzdlog.com/" target="_blank" class="btn-more">Вэбсайт <i
+                            class="fas fa-external-link-alt"></i></a>
+                </div>
+
+                <!-- SJ Logistics -->
+                <div class="team-card partner-card">
+                    <div class="partner-logo-container">
+                        <img src="SJ.png" alt="SJ Logistics" class="partner-logo">
+                    </div>
+                    <h3>SJ Logistics</h3>
+                    <a href="https://sjl.co.kr/en/" target="_blank" class="btn-more">Вэбсайт <i
+                            class="fas fa-external-link-alt"></i></a>
+                </div>
+
+                <!-- TransContainer -->
+                <div class="team-card partner-card">
+                    <div class="partner-logo-container">
+                        <img src="tkonteiner.png" alt="ТрансКонтейнер" class="partner-logo">
+                    </div>
+                    <h3>ТрансКонтейнер</h3>
+                    <a href="https://trcont.com/" target="_blank" class="btn-more">Вэбсайт <i
+                            class="fas fa-external-link-alt"></i></a>
+                </div>
+
+                <!-- LOXX Group -->
+                <div class="team-card partner-card">
+                    <div class="partner-logo-container">
+                        <img src="LOXX.svg" alt="LOXX Group" class="partner-logo">
+                    </div>
+                    <h3>LOXX</h3>
+                    <a href="https://www.loxx.de/" target="_blank" class="btn-more">Вэбсайт <i
+                            class="fas fa-external-link-alt"></i></a>
+                </div>
+
+                <!-- Dongyoung Shipping -->
+                <div class="team-card partner-card">
+                    <div class="partner-logo-container">
+                        <img src="dongyoung.png" alt="Dongyoung Shipping" class="partner-logo">
+                    </div>
+                    <h3>Dongyoung</h3>
+                    <a href="https://www.pcsline.co.kr/" target="_blank" class="btn-more">Вэбсайт <i
+                            class="fas fa-external-link-alt"></i></a>
+                </div>
+
+                <!-- Eurosib -->
+                <div class="team-card partner-card">
+                    <div class="partner-logo-container">
+                        <img src="evrosib.png" alt="Евросиб" class="partner-logo">
+                    </div>
+                    <h3>Евросиб</h3>
+                    <a href="https://eurosib.biz/" target="_blank" class="btn-more">Вэбсайт <i
+                            class="fas fa-external-link-alt"></i></a>
+                </div>
+
+                <!-- FESCO -->
+                <div class="team-card partner-card">
+                    <div class="partner-logo-container">
+                        <img src="fesco.png" alt="FESCO" class="partner-logo">
+                    </div>
+                    <h3>ФЕСКО</h3>
+                    <a href="https://www.fesco.ru/" target="_blank" class="btn-more">Вэбсайт <i
+                            class="fas fa-external-link-alt"></i></a>
+                </div>
+
+                <!-- Novaya Logistika -->
+                <div class="team-card partner-card">
+                    <div class="partner-logo-container">
+                        <img src="novaylog.png" alt="Новая логистика" class="partner-logo">
+                    </div>
+                    <h3>Новая Логистическая</h3>
+                    <a href="https://newlogistic.com/" target="_blank" class="btn-more">Вэбсайт <i
+                            class="fas fa-external-link-alt"></i></a>
+                </div>
+
+                <!-- Rail Cargo Group -->
+                <div class="team-card partner-card">
+                    <div class="partner-logo-container">
+                        <img src="railcargo.svg" alt="Rail Cargo Group" class="partner-logo">
+                    </div>
+                    <h3>Рейл Карго Групп</h3>
+                    <a href="https://www.railcargo.com/" target="_blank" class="btn-more">Вэбсайт <i
+                            class="fas fa-external-link-alt"></i></a>
+                </div>
+
+                <!-- RST Logistics -->
+                <div class="team-card partner-card">
+                    <div class="partner-logo-container" style="background: #e2e8f0;">
+                        <img src="rst.png" alt="RST Logistics" class="partner-logo">
+                    </div>
+                    <h3>РСТ Логистик</h3>
+                    <a href="https://railst.ru/" target="_blank" class="btn-more">Вэбсайт <i
+                            class="fas fa-external-link-alt"></i></a>
+                </div>
+
+                <!-- Rusagro -->
+                <div class="team-card partner-card">
+                    <div class="partner-logo-container">
+                        <img src="rusagro.png" alt="Rusagro" class="partner-logo">
+                    </div>
+                    <h3>РусАгроТранс</h3>
+                    <a href="https://www.rusagrotrans.ru/" target="_blank" class="btn-more">Вэбсайт <i
+                            class="fas fa-external-link-alt"></i></a>
+                </div>
+
+                <!-- RZD Business Active -->
+                <div class="team-card partner-card">
+                    <div class="partner-logo-container">
+                        <img src="rzdba.svg" alt="RZD Business Active" class="partner-logo">
+                    </div>
+                    <h3>РЖД Бизнес Актив</h3>
+                    <a href="https://rzdba.ru/" target="_blank" class="btn-more">Вэбсайт <i
+                            class="fas fa-external-link-alt"></i></a>
+                </div>
+
+                <!-- Sinotrans -->
+                <div class="team-card partner-card">
+                    <div class="partner-logo-container">
+                        <img src="sinotrans.jpg" alt="Sinotrans" class="partner-logo">
+                    </div>
+                    <h3>Синотранс</h3>
+                    <a href="https://www.sinotrans.com/" target="_blank" class="btn-more">Вэбсайт <i
+                            class="fas fa-external-link-alt"></i></a>
+                </div>
+
+                <!-- SK Lines -->
+                <div class="team-card partner-card">
+                    <div class="partner-logo-container">
+                        <img src="skl.png" alt="СК Линии" class="partner-logo">
+                    </div>
+                    <h3>СКЛ</h3>
+                    <a href="https://sklines.ru/" target="_blank" class="btn-more">Вэбсайт <i
+                            class="fas fa-external-link-alt"></i></a>
+                </div>
+
+                <!-- Logoper -->
+                <div class="team-card partner-card">
+                    <div class="partner-logo-container">
+                        <img src="logoper.png" alt="Логопер" class="partner-logo">
+                    </div>
+                    <h3>Логопер</h3>
+                    <a href="https://logoper.ru/" target="_blank" class="btn-more">Вэбсайт <i
+                            class="fas fa-external-link-alt"></i></a>
+                </div>
+
+                <!-- Transit -->
+                <div class="team-card partner-card">
+                    <div class="partner-logo-container">
+                        <img src="tranzit.png" alt="Транзит" class="partner-logo">
+                    </div>
+                    <h3>Транзит</h3>
+                    <a href="https://transitllc.ru/" target="_blank" class="btn-more">Вэбсайт <i
+                            class="fas fa-external-link-alt"></i></a>
+                </div>
+
+                <!-- TransSynergy -->
+                <div class="team-card partner-card">
+                    <div class="partner-logo-container">
+                        <img src="transsynerg.svg" alt="Транссинергия" class="partner-logo">
+                    </div>
+                    <h3>Транс Синергия</h3>
+                    <a href="https://transsin.ru/" target="_blank" class="btn-more">Вэбсайт <i
+                            class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Холбоо барих</span>
+                <h2 class="section-title">Бидэнтэй <span class="text-gradient">холбогдох</span></h2>
+                <p class="section-subtitle">Таны асуултад хариулахад бэлэн</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h4>Хаяг</h4>
+                            <p>Улаанбаатар хот, Баянгол дүүрэг,<br>Үндсэн хуулийн гудамж, Рокмон төв, 7 давхарт</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                        <div>
+                            <h4>Утас</h4>
+                            <p>+976 7011-6334<br>+976 7013-6334<br>+976 7000-6334</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h4>Имэйл</h4>
+                            <p>info@mrt.mn<br>monretrans@gmail.com<br>monretrans@mrt.mn</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-clock"></i></div>
+                        <div>
+                            <h4>Ажлын цаг</h4>
+                            <p>Даваа - Баасан: 08:00 - 17:00</p>
+                        </div>
+                    </div>
+                    <div class="contact-social">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder=" " required>
+                        <label for="name">Нэр</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder=" " required>
+                        <label for="email">Имэйл</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="phone" placeholder=" ">
+                        <label for="phone">Утас</label>
+                    </div>
+                    <div class="form-group">
+                        <select id="subject" required>
+                            <option value="" disabled selected>Сэдвээ сонгоно уу</option>
+                            <option value="partnership">Хамтын ажиллагаа</option>
+                            <option value="career">Ажлын байр</option>
+                            <option value="media">Тээврийн үнэ асуух</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="4" placeholder=" " required></textarea>
+                        <label for="message">Мессеж</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+                        <span>Илгээх</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="nav-logo">
+                        <img src="logonew.png" alt="MRT Group" class="logo-img"
+                            style="height: 65px; width: auto; max-width: 100%; object-fit: contain;">
+                    </a>
+                    <p>Монголын тэргүүлэгч компаниуд. Тээвэр логистик, худалдаа, зөвлөх үйлчилгээ, менежмент, салбартаа
+                        20+
+                        жил.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Компаниуд</h4>
+                    <ul>
+                        <li><a href="management.html">МРТ Менежмент ХХК</a></li>
+                        <li><a href="monretrans.html">Монретранс ХХК</a></li>
+                        <li><a href="cargo.html">МРТ Карго ХХК</a></li>
+                        <li><a href="finance.html">МРТ Финанс ХХК</a></li>
+                        <li><a href="rusexport.html">Русэкспорт ХХК</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Холбоосууд</h4>
+                    <ul>
+                        <li><a href="#">Ажлын байр</a></li>
+                        <li><a href="#">Мэдээ</a></li>
+                        <li><a href="#">Нууцлал</a></li>
+                        <li><a href="#">Үйлчилгээний нөхцөл</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Монретранс Групп. Бүх эрх хуулиар хамгаалагдсан.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

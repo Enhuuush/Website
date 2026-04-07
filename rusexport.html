@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="mn">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Русэкспорт ХХК</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="icon" type="image/png" href="logonew2.png">
+    <style>
+        :root {
+            --bg-dark: #0b1426;
+            --bg-dark-2: #0f1a30;
+            --bg-navbar-light: #e3f2fd;
+            --accent-cyan: #00d4ff;
+            --accent-teal: #00b8d4;
+            --text-white: #f0f4ff;
+            --text-light: #a0b4d0;
+            --text-dark: #1a2a44;
+            --gradient-main: linear-gradient(135deg, #00b8d4, #00d4ff);
+            --radius-lg: 20px;
+            --transition: 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--bg-dark);
+            color: var(--text-white);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Navigation */
+        .nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            padding: 15px 0;
+            background: var(--bg-navbar-light);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(0, 184, 212, 0.1);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+
+        .nav-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .back-link {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--text-dark);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+            transition: var(--transition);
+        }
+
+        .back-link:hover {
+            color: var(--accent-cyan);
+            transform: translateX(-5px);
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 160px 0 80px;
+            position: relative;
+            min-height: 80vh;
+            display: flex;
+            align-items: center;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: start;
+        }
+
+        .hero-content {
+            text-align: left;
+        }
+
+        .hero-content h1 {
+            font-size: clamp(28px, 4vw, 42px);
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 24px;
+            letter-spacing: -1px;
+        }
+
+        .hero-content h1 span {
+            display: inline-block;
+            margin-left: 8px;
+            background: var(--gradient-main);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-content p {
+            font-size: 16px;
+            color: var(--text-light);
+            margin-bottom: 24px;
+            max-width: 600px;
+            text-align: justify;
+        }
+
+        .hero-image {
+            position: relative;
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.5);
+            max-height: 500px;
+            /* Slightly larger to match list content */
+            display: flex;
+            align-items: center;
+            margin-top: 80px;
+        }
+
+        .hero-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.6s ease;
+        }
+
+        .hero-image:hover img {
+            transform: scale(1.05);
+        }
+
+        .services-list {
+            list-style: none;
+            margin: 30px 0;
+            display: grid;
+            gap: 15px;
+        }
+
+        .service-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            background: rgba(255, 255, 255, 0.03);
+            padding: 15px 20px;
+            border-radius: 12px;
+            border: 1px solid rgba(0, 212, 255, 0.1);
+            transition: var(--transition);
+        }
+
+        .service-item:hover {
+            background: rgba(0, 212, 255, 0.05);
+            border-color: var(--accent-cyan);
+            transform: translateX(10px);
+        }
+
+        .service-item i {
+            width: 35px;
+            height: 35px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--gradient-main);
+            border-radius: 50%;
+            font-size: 14px;
+            color: var(--bg-dark);
+            flex-shrink: 0;
+            box-shadow: 0 0 15px rgba(0, 212, 255, 0.2);
+        }
+
+        .service-item span {
+            font-size: 15px;
+            font-weight: 500;
+            color: var(--text-white);
+        }
+
+        .hero-footer-text {
+            font-size: 16px;
+            color: var(--text-light);
+            margin-top: 30px;
+            line-height: 1.8;
+            text-align: justify;
+            max-width: 600px;
+        }
+
+        /* Services Grid */
+        .section {
+            padding: 100px 0;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-header h2 {
+            font-size: 36px;
+            font-weight: 800;
+            margin-bottom: 16px;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background: var(--bg-dark-2);
+            padding: 40px;
+            border-radius: var(--radius-lg);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: var(--gradient-main);
+            transform: scaleX(0);
+            transition: var(--transition);
+            transform-origin: left;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            background: rgba(15, 26, 48, 0.9);
+            border-color: var(--accent-cyan);
+            box-shadow: 0 20px 40px rgba(0, 212, 255, 0.1);
+        }
+
+        .service-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .service-card i {
+            font-size: 32px;
+            color: var(--accent-cyan);
+            margin-bottom: 24px;
+        }
+
+        .service-card h3 {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 16px;
+        }
+
+        .service-card p {
+            color: var(--text-light);
+            font-size: 15px;
+            text-align: justify;
+        }
+
+        /* Footer */
+        .footer {
+            padding: 60px 0;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 14px;
+        }
+
+        @media (max-width: 768px) {
+            .hero-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+                text-align: center;
+            }
+
+            .hero-content p {
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .hero {
+                padding-top: 120px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="nav">
+        <div class="container">
+            <div class="nav-content">
+                <a href="index.html" class="back-link">
+                    <i class="fas fa-arrow-left"></i> Буцах
+                </a>
+                <img src="logonew2.png" alt="RusExport" style="height: 65px; width: auto;">
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <h1>Русэкспорт <span>ХХК</span></h1>
+                    <p>Орос, Монгол, Хятад 3 улсын зааг дээр улс хоорондын тээвэр, ложистикийн үйлчилгээ хөгжиж буй нь
+                        ОХУ-аас бараа нийлүүлэх эрэлт огцом нэмэгдэхэд хүргэсэн ба Орос улсаас бараа бүтээгдэхүүнийг
+                        Монгол, Хятад руу нийлүүлэх хэрэгцээг хангахын тулд “Монретранс” группын бүрэлдэхүүн болох
+                        “Русэкспорт” компанийг 2010 онд байгуулсан.</p>
+
+                    <p style="margin-top: 20px;">“Русэкспорт” компани нь бараа бүтээгдэхүүний экспортын цогц үйлчилгээг
+                        үзүүлдэг бөгөөд дараах чиглэлээр үйл ажиллагаа явуулдаг:</p>
+
+                    <div class="services-list">
+                        <div class="service-item">
+                            <i class="fas fa-file-invoice-dollar"></i>
+                            <span>Барааны мэдүүлэг</span>
+                        </div>
+                        <div class="service-item">
+                            <i class="fas fa-file-shield"></i>
+                            <span>Зөвшөөрөл авахад шаардлагатай бүх бичиг баримтын бүрдүүлэлт</span>
+                        </div>
+                        <div class="service-item">
+                            <i class="fas fa-truck-loading"></i>
+                            <span>Ачаа тээврийн хэрэгсэлд ачих үйл ажиллагаа</span>
+                        </div>
+                        <div class="service-item">
+                            <i class="fas fa-route"></i>
+                            <span>Хамгийн хямд ложистик шийдлийн зардлыг тооцож гаргах</span>
+                        </div>
+                    </div>
+
+                    <p class="hero-footer-text">
+                        Групп компанийн давуу тал, боломжийг ашиглан үйлчлүүлэгчдэдээ цогц шийдлийг үзүүлдэг.
+                    </p>
+                </div>
+                <div class="hero-image">
+                    <img src="rusexport.jpg" alt="Russia-Mongolia Trade and Supply Chain">
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Русэкспорт. Бүх эрх хуулиар хамгаалагдсан.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
